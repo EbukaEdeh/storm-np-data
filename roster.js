@@ -1,7 +1,8 @@
-/* Naruto x Boruto: Storm Connections — custom NP/DP roster
+﻿/* Naruto x Boruto: Storm Connections — custom NP/DP roster
    One entry per real character slot in the game (costumes merged).
    Costs follow the Ninja Points sheet (2026-11-27).
    Fields: name, form, dp, group, era, easeOfLearning, supportType */
+window.ROSTER_VERSION = 2;   /* bump with every data change */
 window.DP_MAX = 12;
 window.ROSTER = [
   ["Naruto Uzumaki","Part 1",6,"uzumaki","Original",5,"Strike Back"],
