@@ -77,7 +77,7 @@ window.ROSTER = [
   ["Kakashi Hatake","Kid",3,"konoha","Original",4,"Charge Guard"],
   ["Rin Nohara","",1,"konoha","Original",4,"Charge Assist"],
   ["Gaara","Part 1",3,"sand","Original",4,"Charge Guard"],
-  ["Gaara","Kazekage",3,"sand","Shippuden",4,"Charge Guard"],
+  ["Gaara","Kazekage",4,"sand","Shippuden",4,"Charge Guard"],
   ["Kankuro","Part 1",5,"sand","Original",3,"Charge Guard"],
   ["Kankuro","Shippuden",4,"sand","Shippuden",3,"Charge Guard"],
   ["Temari","Part 1",3,"sand","Original",4,"Cover Fire"],
