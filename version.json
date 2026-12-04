@@ -1,6 +1,6 @@
 {
   "version": "1.2",
   "versionCode": 3,
-  "url": "https://cdn.jsdelivr.net/gh/EbukaEdeh/storm-np-data@v1.2/NarutoNP-TeamBuild.apk",
+  "url": "https://github.com/EbukaEdeh/storm-np-data/releases/latest/download/NarutoNP-TeamBuild.apk",
   "notes": "Squad saves, HUD front-end, rotation lock respected, in-app build notice."
 }
