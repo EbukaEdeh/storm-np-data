@@ -1,6 +1,6 @@
 {
   "version": "1.2",
-  "versionCode": 3,
+  "versionCode": 4,
   "url": "https://github.com/EbukaEdeh/storm-np-data/releases/latest/download/NarutoNP-TeamBuild.apk",
   "notes": "FT Fight Tracker (personal + versus, stats), squad portraits fixed, encoding fixed, delete/rename/move on saves, rotation lock respected."
 }
