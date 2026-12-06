@@ -1,1 +1,1 @@
-npVersion({"version":"1.2","versionCode":4,"url":"https://github.com/EbukaEdeh/storm-np-data/releases/latest/download/NarutoNP-TeamBuild.apk"});
+npVersion({"version":"1.2.1","versionCode":5,"sha256":"c83486d763fd13e7643ba24ea73e1064bdd55be219c6de2389f2ed16e0f93d93","url":"https://github.com/EbukaEdeh/storm-np-data/releases/download/v1.2.1/NarutoNP-TeamBuild.apk"});
